@@ -1,0 +1,19 @@
+:root { color-scheme: light dark; --bg: light-dark(#eef3f4, #0f2027); --card: light-dark(#fff, #18313a);
+  --ink: light-dark(#12323b, #e4f1f2); --accent: light-dark(#0b6e79, #5cc8d2); --bad: light-dark(#b3261e, #ff8a80); --good: light-dark(#1b7a4b, #6fd6a0); }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.5 "Segoe UI", system-ui, sans-serif; }
+main { max-width: 70rem; margin: auto; padding: 1.5rem; display: grid; gap: 1.5rem; grid-template-columns: 2fr 1fr; align-items: start; }
+header { grid-column: 1 / -1; } h1 { margin: 0; font-size: 2.2rem; }
+form, aside { background: var(--card); padding: 1.25rem; border-radius: 8px; }
+form { display: grid; gap: .8rem; grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr)); }
+label { display: grid; gap: .2rem; font-size: .9rem; }
+input, select, button { font: inherit; padding: .5rem; border: 1px solid var(--accent); border-radius: 4px; background: var(--card); color: var(--ink); min-width: 0; }
+button { grid-column: 1 / -1; background: var(--accent); color: var(--card); font-weight: 600; cursor: pointer; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+aside { position: sticky; top: 1rem; }
+.score { font-size: 4rem; font-weight: 700; margin: 0; }
+.risk { --tone: var(--bad); } .safe { --tone: var(--good); } .score, h2 { color: var(--tone); }
+.meter { position: relative; height: 14px; background: var(--bg); }
+.meter i { display: block; height: 100%; background: var(--tone); }
+.meter b { position: absolute; top: -4px; bottom: -4px; width: 3px; background: var(--ink); }
+@media (max-width: 800px) { main { grid-template-columns: 1fr; } aside { position: static; } }
