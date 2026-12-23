@@ -1,7 +1,30 @@
+
+# Python virtual environments
 .venv/
+venv/
+backend/.venv/
+
+# Python cache
 __pycache__/
+*.py[cod]
 .pytest_cache/
+
+# Training-only files
+.ipynb_checkpoints/
+
+# Frontend dependencies
+frontend/node_modules/
 node_modules/
-dist/
+
+# Environment files
 .env
-backend/data/*.csv
+.env.*
+!.env.example
+
+# Local editor files
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
