@@ -1,0 +1,14 @@
+# Python cache and virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Training-only files
+data/
+reports/
+tests/
+ml/train.py
+ml/eda.py
+requirements-training.txt
