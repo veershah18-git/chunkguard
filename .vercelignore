@@ -1,0 +1,18 @@
+# Python virtual environments
+backend/.venv/
+backend/venv/
+
+# Python cache
+backend/**/__pycache__/
+backend/**/*.pyc
+backend/.pytest_cache/
+
+# Development files
+backend/tests/
+backend/**/*.ipynb
+
+# Frontend dependencies
+frontend/node_modules/
+
+# Git files
+.git/
